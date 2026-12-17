@@ -1,0 +1,10 @@
+node_modules
+coverage
+.git
+.github
+docs
+tests
+.env
+.DS_Store
+*.log
+.scannerwork
