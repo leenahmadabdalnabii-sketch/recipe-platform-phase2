@@ -1,0 +1,8 @@
+# Code Owners — Change Control Board (Phase 1 SCM Design / IM1)
+# Replace placeholder teammates with their exact GitHub usernames if needed.
+* @leenahmadabdalnabii-sketch
+/.github/ @leenahmadabdalnabii-sketch
+/docs/ @leenahmadabdalnabii-sketch
+Dockerfile @leenahmadabdalnabii-sketch
+docker-compose.yml @leenahmadabdalnabii-sketch
+sonar-project.properties @leenahmadabdalnabii-sketch

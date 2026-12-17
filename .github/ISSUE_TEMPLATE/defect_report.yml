@@ -1,0 +1,73 @@
+name: Defect Report
+description: Report a software defect (aligned with Phase 1 SQA Plan Appendix A)
+title: "[DEFECT] "
+labels: ["defect"]
+body:
+  - type: input
+    id: defect-id
+    attributes:
+      label: Defect ID
+      placeholder: "e.g., DEF-001"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Detailed explanation of the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Navigate to...
+        2. Submit...
+        3. Observe...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Result
+      description: Expected system behavior according to requirements.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Result
+      description: Observed system behavior or error message.
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Low
+        - Medium
+        - High
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - Low
+        - Medium
+        - High
+    validations:
+      required: true
+  - type: input
+    id: sonar-ref
+    attributes:
+      label: SonarQube / CI Reference (optional)
+      placeholder: "Link to SonarQube issue or failed GitHub Actions run"
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification Result (filled after fix)
+      placeholder: "Retest outcome and PR link"
